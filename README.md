@@ -169,3 +169,11 @@ This puts every jar, with its sources jar, in `build/libs/<mod version>/`. Write
 ## Licence
 
 This mod uses the MIT licence. See the [LICENSE](LICENSE) file.
+
+## Disclaimer
+
+This software is provided "as is", without warranty of any kind, as set out in the [LICENSE](LICENSE). To the extent permitted by law, the authors are not liable for any loss or damage from using it, including lost data, lost work or damage to files or projects. Nothing here limits liability that cannot be limited by law, such as for death or personal injury caused by negligence.
+
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+
+Back up your work before using it. You use it at your own risk.
