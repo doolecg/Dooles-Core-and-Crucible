@@ -6,6 +6,8 @@ You start with wooden gear and work your way up through bone, flint, copper, iro
 
 The current version is **0.3.1**. See the [changelog](CHANGELOG.md) for every version, or the [0.3.1 release notes](release-notes/0.3.1.md).
 
+For questions and help, join the [Discord](https://discord.gg/2vVK69Byt2).
+
 ## What's in it
 
 - Nine tiers of tools, weapons, spears, maces and armour
